@@ -91,12 +91,6 @@ function funAddCartUserFunction(e, t) {
         : $("#modalcompra .modal-body").html("Ha habido un problema y el producto no pudo ser agregado a tu carrito:<br>" + t),
         $("#modalcompra").modal("show");
 }
-function funNOAddCartUserFunction(e, t) {
-    -1 == e &&
-        ($("#modalMensaje .modal-header").html("<h5 class='modal-title' id='exampleModalLabel'>El producto no ha sido agregado a su carrito</h5>"),
-        $("#modalMensaje .modal-body").html("Ha habido un problema y el producto no pudo ser agregado a tu carrito.")),
-        $("#modalMensaje ").modal("show");
-}
 function cambiarDeliveryLogin(e) {
     funLoading(1), funSetSessionVariable("DL", "0"), funDelivery(e);
 }
